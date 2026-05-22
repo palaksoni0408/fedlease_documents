@@ -1,0 +1,283 @@
+{
+  "final_metrics": {
+    "phrasebank_test": {
+      "per_client": {
+        "client_0": {
+          "accuracy": 0.82560706401766,
+          "macro_f1": 0.7202009009363745,
+          "weighted_f1": 0.8234478075990749,
+          "macro_precision": 0.7346457544116555,
+          "macro_recall": 0.7455133391130063,
+          "f1_negative": 0.5987261146496815,
+          "f1_neutral": 0.966131907308378,
+          "f1_positive": 0.5957446808510638,
+          "round": -1,
+          "source": "phrasebank"
+        },
+        "client_1": {
+          "accuracy": 0.891832229580574,
+          "macro_f1": 0.8372918413364356,
+          "weighted_f1": 0.8918299863151146,
+          "macro_precision": 0.8531642839167376,
+          "macro_recall": 0.8300641626474489,
+          "f1_negative": 0.7454545454545455,
+          "f1_neutral": 0.9582577132486388,
+          "f1_positive": 0.8081632653061225,
+          "round": -1,
+          "source": "phrasebank"
+        },
+        "client_2": {
+          "accuracy": 0.8830022075055187,
+          "macro_f1": 0.8084633965068747,
+          "weighted_f1": 0.8836490779911454,
+          "macro_precision": 0.8098461821866078,
+          "macro_recall": 0.8180868592442697,
+          "f1_negative": 0.6811594202898551,
+          "f1_neutral": 0.975,
+          "f1_positive": 0.7692307692307693,
+          "round": -1,
+          "source": "phrasebank"
+        },
+        "client_3": {
+          "accuracy": 0.8123620309050773,
+          "macro_f1": 0.6944093078394348,
+          "weighted_f1": 0.8068965436304771,
+          "macro_precision": 0.7274476210871971,
+          "macro_recall": 0.733866056421472,
+          "f1_negative": 0.5847953216374269,
+          "f1_neutral": 0.9696969696969697,
+          "f1_positive": 0.5287356321839081,
+          "round": -1,
+          "source": "phrasebank"
+        },
+        "client_4": {
+          "accuracy": 0.8565121412803532,
+          "macro_f1": 0.7747012261677281,
+          "weighted_f1": 0.8583038265666579,
+          "macro_precision": 0.7726612085232775,
+          "macro_recall": 0.796704827682289,
+          "f1_negative": 0.6621621621621622,
+          "f1_neutral": 0.969258589511754,
+          "f1_positive": 0.6926829268292682,
+          "round": -1,
+          "source": "phrasebank"
+        },
+        "client_5": {
+          "accuracy": 0.7571743929359823,
+          "macro_f1": 0.6383001216957794,
+          "weighted_f1": 0.7320831033047814,
+          "macro_precision": 0.6699731646540158,
+          "macro_recall": 0.6976182643186571,
+          "f1_negative": 0.6432748538011696,
+          "f1_neutral": 0.8989547038327527,
+          "f1_positive": 0.37267080745341613,
+          "round": -1,
+          "source": "twitter"
+        },
+        "client_6": {
+          "accuracy": 0.7880794701986755,
+          "macro_f1": 0.7270544992377207,
+          "weighted_f1": 0.7760203659621443,
+          "macro_precision": 0.7658260233918129,
+          "macro_recall": 0.7080678856397196,
+          "f1_negative": 0.7288135593220338,
+          "f1_neutral": 0.862876254180602,
+          "f1_positive": 0.5894736842105263,
+          "round": -1,
+          "source": "twitter"
+        },
+        "client_7": {
+          "accuracy": 0.7571743929359823,
+          "macro_f1": 0.6737835284597874,
+          "weighted_f1": 0.7470213139087312,
+          "macro_precision": 0.6739310610016861,
+          "macro_recall": 0.7243078703560016,
+          "f1_negative": 0.6787878787878788,
+          "f1_neutral": 0.8776978417266187,
+          "f1_positive": 0.4648648648648649,
+          "round": -1,
+          "source": "twitter"
+        },
+        "client_8": {
+          "accuracy": 0.8167770419426048,
+          "macro_f1": 0.7617256744391522,
+          "weighted_f1": 0.8132594869640606,
+          "macro_precision": 0.7690209615857647,
+          "macro_recall": 0.7563353976008149,
+          "f1_negative": 0.7377049180327869,
+          "f1_neutral": 0.8963093145869947,
+          "f1_positive": 0.6511627906976745,
+          "round": -1,
+          "source": "twitter"
+        },
+        "client_9": {
+          "accuracy": 0.7328918322295805,
+          "macro_f1": 0.63764433117225,
+          "weighted_f1": 0.719947869366298,
+          "macro_precision": 0.6615629944710598,
+          "macro_recall": 0.6250878503409525,
+          "f1_negative": 0.5641025641025641,
+          "f1_neutral": 0.8412162162162162,
+          "f1_positive": 0.5076142131979695,
+          "round": -1,
+          "source": "twitter"
+        }
+      },
+      "aggregate": {
+        "mean_accuracy": 0.8121412803532009,
+        "mean_macro_f1": 0.7273574827791538
+      },
+      "in_domain": {
+        "mean_accuracy": 0.8538631346578367,
+        "mean_macro_f1": 0.7670133345573695
+      },
+      "cross_domain": {
+        "mean_accuracy": 0.7704194260485651,
+        "mean_macro_f1": 0.687701631000938
+      }
+    },
+    "twitter_test": {
+      "per_client": {
+        "client_0": {
+          "accuracy": 0.6937578550481777,
+          "macro_f1": 0.500125918271349,
+          "weighted_f1": 0.6624759204294285,
+          "macro_precision": 0.567790320496736,
+          "macro_recall": 0.4922881655291915,
+          "f1_negative": 0.25157232704402516,
+          "f1_neutral": 0.8342755132401071,
+          "f1_positive": 0.41452991452991456,
+          "round": -1,
+          "source": "phrasebank"
+        },
+        "client_1": {
+          "accuracy": 0.6778382907415166,
+          "macro_f1": 0.5271738674765474,
+          "weighted_f1": 0.6620492191702192,
+          "macro_precision": 0.5553321013681228,
+          "macro_recall": 0.5136758777714062,
+          "f1_negative": 0.3741496598639456,
+          "f1_neutral": 0.8108768713718302,
+          "f1_positive": 0.3964950711938664,
+          "round": -1,
+          "source": "phrasebank"
+        },
+        "client_2": {
+          "accuracy": 0.6761625471302891,
+          "macro_f1": 0.49887579615363314,
+          "weighted_f1": 0.6522955425165679,
+          "macro_precision": 0.5387222837087048,
+          "macro_recall": 0.4865275759094893,
+          "f1_negative": 0.31675874769797424,
+          "f1_neutral": 0.8206668669270051,
+          "f1_positive": 0.35920177383592017,
+          "round": -1,
+          "source": "phrasebank"
+        },
+        "client_3": {
+          "accuracy": 0.6849602010892334,
+          "macro_f1": 0.5123612846010136,
+          "weighted_f1": 0.6673393075027134,
+          "macro_precision": 0.5468710370171525,
+          "macro_recall": 0.5032705142261542,
+          "f1_negative": 0.31365313653136534,
+          "f1_neutral": 0.8357384095793675,
+          "f1_positive": 0.38769230769230767,
+          "round": -1,
+          "source": "phrasebank"
+        },
+        "client_4": {
+          "accuracy": 0.6786761625471303,
+          "macro_f1": 0.5024396762442885,
+          "weighted_f1": 0.6517551904772153,
+          "macro_precision": 0.5390360326200517,
+          "macro_recall": 0.4884811475055091,
+          "f1_negative": 0.358974358974359,
+          "f1_neutral": 0.8194774346793349,
+          "f1_positive": 0.32886723507917176,
+          "round": -1,
+          "source": "phrasebank"
+        },
+        "client_5": {
+          "accuracy": 0.8110599078341014,
+          "macro_f1": 0.7443135326836999,
+          "weighted_f1": 0.8110372506674967,
+          "macro_precision": 0.7442426627062972,
+          "macro_recall": 0.7449030886950152,
+          "f1_negative": 0.6566757493188011,
+          "f1_neutral": 0.8833010960670535,
+          "f1_positive": 0.6929637526652452,
+          "round": -1,
+          "source": "twitter"
+        },
+        "client_6": {
+          "accuracy": 0.8081273565144533,
+          "macro_f1": 0.7437148905011223,
+          "weighted_f1": 0.8072443189284356,
+          "macro_precision": 0.7471079840686011,
+          "macro_recall": 0.7405212294309739,
+          "f1_negative": 0.6760168302945302,
+          "f1_neutral": 0.8778454632895158,
+          "f1_positive": 0.6772823779193206,
+          "round": -1,
+          "source": "twitter"
+        },
+        "client_7": {
+          "accuracy": 0.8047758692919983,
+          "macro_f1": 0.736553122239776,
+          "weighted_f1": 0.8045996492420909,
+          "macro_precision": 0.7379187931691628,
+          "macro_recall": 0.7354865291237332,
+          "f1_negative": 0.6253443526170799,
+          "f1_neutral": 0.8758043758043758,
+          "f1_positive": 0.7085106382978723,
+          "round": -1,
+          "source": "twitter"
+        },
+        "client_8": {
+          "accuracy": 0.8014243820695434,
+          "macro_f1": 0.7387800599977963,
+          "weighted_f1": 0.8030796397710243,
+          "macro_precision": 0.7324356085707974,
+          "macro_recall": 0.7457106244632709,
+          "f1_negative": 0.6521145975443383,
+          "f1_neutral": 0.8724656638325703,
+          "f1_positive": 0.6917599186164801,
+          "round": -1,
+          "source": "twitter"
+        },
+        "client_9": {
+          "accuracy": 0.7989107666527021,
+          "macro_f1": 0.7270240436487502,
+          "weighted_f1": 0.7990745896101903,
+          "macro_precision": 0.7263807853633827,
+          "macro_recall": 0.7276813142897902,
+          "f1_negative": 0.6305555555555555,
+          "f1_neutral": 0.8768982229402261,
+          "f1_positive": 0.6736183524504692,
+          "round": -1,
+          "source": "twitter"
+        }
+      },
+      "aggregate": {
+        "mean_accuracy": 0.7435693338919146,
+        "mean_macro_f1": 0.6231362191817976
+      },
+      "in_domain": {
+        "mean_accuracy": 0.8048596564725597,
+        "mean_macro_f1": 0.7380771298142289
+      },
+      "cross_domain": {
+        "mean_accuracy": 0.6822790113112693,
+        "mean_macro_f1": 0.5081953085493663
+      }
+    },
+    "_headline": {
+      "in_domain_mean_accuracy": 0.8293613955651982,
+      "in_domain_mean_macro_f1": 0.7525452321857993
+    }
+  },
+  "baseline": "per_client_lora",
+  "seed": 123,
+  "total_local_epochs": 55
+}

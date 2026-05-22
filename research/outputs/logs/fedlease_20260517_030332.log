@@ -1,0 +1,4 @@
+2026-05-17 03:03:32 | fedlease | INFO | Device: cuda
+2026-05-17 03:03:32 | fedlease | INFO | GPU: NVIDIA RTX A5000 | VRAM: 25.8 GB
+2026-05-17 03:03:32 | fedlease | INFO | Config: clients=10, rounds=25, lora_rank=4, max_experts=8
+2026-05-17 03:03:32 | fedlease | INFO | Loading datasets …

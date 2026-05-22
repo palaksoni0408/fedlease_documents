@@ -1,0 +1,59 @@
+{
+  "final_metrics": {
+    "phrasebank_test": {
+      "per_client": {
+        "client_oracle": {
+          "accuracy": 0.9713024282560706,
+          "macro_f1": 0.9590677854457382,
+          "weighted_f1": 0.9715179440944681,
+          "macro_precision": 0.9537723808481932,
+          "macro_recall": 0.9655319747653128,
+          "f1_negative": 0.9291338582677166,
+          "f1_neutral": 0.9837837837837838,
+          "f1_positive": 0.9642857142857143,
+          "round": -1
+        }
+      },
+      "aggregate": {
+        "mean_accuracy": 0.9713024282560706,
+        "mean_macro_f1": 0.9590677854457382
+      },
+      "in_domain": {
+        "mean_accuracy": 0.9713024282560706,
+        "mean_macro_f1": 0.9590677854457382
+      },
+      "cross_domain": {}
+    },
+    "twitter_test": {
+      "per_client": {
+        "client_oracle": {
+          "accuracy": 0.8604943443653121,
+          "macro_f1": 0.8188957809024502,
+          "weighted_f1": 0.8620688750835982,
+          "macro_precision": 0.8082512427646044,
+          "macro_recall": 0.8312667004683344,
+          "f1_negative": 0.7556142668428005,
+          "f1_neutral": 0.9080761654629022,
+          "f1_positive": 0.7929969104016478,
+          "round": -1
+        }
+      },
+      "aggregate": {
+        "mean_accuracy": 0.8604943443653121,
+        "mean_macro_f1": 0.8188957809024502
+      },
+      "in_domain": {
+        "mean_accuracy": 0.8604943443653121,
+        "mean_macro_f1": 0.8188957809024502
+      },
+      "cross_domain": {}
+    },
+    "_headline": {
+      "in_domain_mean_accuracy": 0.9158983863106913,
+      "in_domain_mean_macro_f1": 0.8889817831740943
+    }
+  },
+  "baseline": "centralized",
+  "seed": 123,
+  "total_epochs": 55
+}

@@ -1,0 +1,18 @@
+2026-05-17 12:18:00 | baseline_centralized | INFO | CENTRALIZED baseline | seed=7 | device=cuda
+2026-05-17 12:18:03 | baseline_centralized | INFO | Pooled training: 9935 examples (PB+TW)
+2026-05-17 12:18:04 | baseline_centralized | INFO | Training a single LoRA for 55 epochs over pooled data
+2026-05-17 12:33:58 | baseline_centralized | INFO | [phrasebank_test] acc=0.9492  F1=0.9281
+2026-05-17 12:34:04 | baseline_centralized | INFO | [twitter_test] acc=0.8525  F1=0.8052
+2026-05-17 12:34:04 | baseline_centralized | INFO | HEADLINE: acc=0.9009  F1=0.8667
+2026-05-17 12:34:04 | baseline_centralized | INFO | CENTRALIZED baseline | seed=42 | device=cuda
+2026-05-17 12:34:07 | baseline_centralized | INFO | Pooled training: 9935 examples (PB+TW)
+2026-05-17 12:34:08 | baseline_centralized | INFO | Training a single LoRA for 55 epochs over pooled data
+2026-05-17 12:50:01 | baseline_centralized | INFO | [phrasebank_test] acc=0.9581  F1=0.9402
+2026-05-17 12:50:06 | baseline_centralized | INFO | [twitter_test] acc=0.8521  F1=0.8077
+2026-05-17 12:50:06 | baseline_centralized | INFO | HEADLINE: acc=0.9051  F1=0.8739
+2026-05-17 12:50:06 | baseline_centralized | INFO | CENTRALIZED baseline | seed=123 | device=cuda
+2026-05-17 12:50:10 | baseline_centralized | INFO | Pooled training: 9935 examples (PB+TW)
+2026-05-17 12:50:11 | baseline_centralized | INFO | Training a single LoRA for 55 epochs over pooled data
+2026-05-17 13:06:03 | baseline_centralized | INFO | [phrasebank_test] acc=0.9713  F1=0.9591
+2026-05-17 13:06:09 | baseline_centralized | INFO | [twitter_test] acc=0.8605  F1=0.8189
+2026-05-17 13:06:09 | baseline_centralized | INFO | HEADLINE: acc=0.9159  F1=0.8890

@@ -1,0 +1,33 @@
+2026-05-17 10:58:01 | fedlease | INFO | Device: cuda
+2026-05-17 10:58:01 | fedlease | INFO | GPU: NVIDIA RTX A5000 | VRAM: 25.8 GB
+2026-05-17 10:58:01 | fedlease | INFO | Config: clients=10, rounds=25, lora_rank=4, max_experts=1
+2026-05-17 10:58:01 | fedlease | INFO | Loading datasets …
+2026-05-17 10:58:04 | fedlease | INFO | PhraseBank: 1584 train, 227 val, 453 test
+2026-05-17 10:58:04 | fedlease | INFO | Twitter:    8351 train, 1193 val, 2387 test
+2026-05-17 10:58:04 | fedlease | INFO |   client_0 [phrasebank]: train=317, val=46, dist={0: 40, 1: 207, 2: 70}
+2026-05-17 10:58:04 | fedlease | INFO |   client_1 [phrasebank]: train=317, val=46, dist={0: 32, 1: 190, 2: 95}
+2026-05-17 10:58:04 | fedlease | INFO |   client_2 [phrasebank]: train=317, val=45, dist={0: 45, 1: 185, 2: 87}
+2026-05-17 10:58:04 | fedlease | INFO |   client_3 [phrasebank]: train=317, val=45, dist={0: 50, 1: 204, 2: 63}
+2026-05-17 10:58:04 | fedlease | INFO |   client_4 [phrasebank]: train=316, val=45, dist={0: 45, 1: 187, 2: 84}
+2026-05-17 10:58:04 | fedlease | INFO |   client_5 [twitter]: train=1671, val=239, dist={0: 253, 1: 1089, 2: 329}
+2026-05-17 10:58:04 | fedlease | INFO |   client_6 [twitter]: train=1670, val=239, dist={0: 257, 1: 1067, 2: 346}
+2026-05-17 10:58:04 | fedlease | INFO |   client_7 [twitter]: train=1670, val=239, dist={0: 245, 1: 1101, 2: 324}
+2026-05-17 10:58:04 | fedlease | INFO |   client_8 [twitter]: train=1670, val=238, dist={0: 237, 1: 1069, 2: 364}
+2026-05-17 10:58:04 | fedlease | INFO |   client_9 [twitter]: train=1670, val=238, dist={0: 260, 1: 1095, 2: 315}
+2026-05-17 10:58:05 | fedlease | INFO | Dataset plots saved to C:\Users\hp\Desktop\Fedlease\outputs\baseline_fedavg_lora_full_seed123\plots
+2026-05-17 10:58:06 | fedlease | INFO | === Starting FedLEASE Training ===
+2026-05-17 11:25:55 | fedlease | INFO | Training complete in 27.8 min
+2026-05-17 11:25:55 | fedlease | INFO | === Results Summary ===
+2026-05-17 11:25:55 | fedlease | INFO | Total rounds: 25
+2026-05-17 11:25:55 | fedlease | INFO | Total communication: 147.46 MB
+2026-05-17 11:25:55 | fedlease | INFO | Optimal experts (M): 1
+2026-05-17 11:25:55 | fedlease | INFO | [phrasebank_test] all=0.9044/0.8772  | in-domain=0.9086/0.8845  | cross=0.9002/0.8698  (acc/F1)
+2026-05-17 11:25:55 | fedlease | INFO | [twitter_test] all=0.8165/0.7709  | in-domain=0.8287/0.7783  | cross=0.8044/0.7635  (acc/F1)
+2026-05-17 11:25:55 | fedlease | INFO | ============================================================
+2026-05-17 11:25:55 | fedlease | INFO | HEADLINE (in-domain mean across both test sets): acc=0.8686  macro_f1=0.8314
+2026-05-17 11:25:55 | fedlease | INFO | ============================================================
+2026-05-17 11:25:55 | fedlease | INFO | Generating visualisation plots …
+2026-05-17 11:25:55 | fedlease | INFO | Clustering plots generated.
+2026-05-17 11:25:55 | fedlease | INFO | Training curve saved.
+2026-05-17 11:25:56 | fedlease | INFO | Communication cost plot saved.
+2026-05-17 11:25:56 | fedlease | INFO | All outputs saved to: C:\Users\hp\Desktop\Fedlease\outputs\baseline_fedavg_lora_full_seed123

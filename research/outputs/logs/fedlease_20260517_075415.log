@@ -1,0 +1,18 @@
+2026-05-17 07:54:16 | fedlease | INFO | Device: cuda
+2026-05-17 07:54:16 | fedlease | INFO | GPU: NVIDIA RTX A5000 | VRAM: 25.8 GB
+2026-05-17 07:54:16 | fedlease | INFO | Config: clients=10, rounds=25, lora_rank=4, max_experts=8
+2026-05-17 07:54:16 | fedlease | INFO | Loading datasets …
+2026-05-17 07:54:19 | fedlease | INFO | PhraseBank: 1584 train, 227 val, 453 test
+2026-05-17 07:54:19 | fedlease | INFO | Twitter:    8351 train, 1193 val, 2387 test
+2026-05-17 07:54:19 | fedlease | INFO |   client_0 [phrasebank]: train=317, val=46, dist={0: 28, 1: 198, 2: 91}
+2026-05-17 07:54:19 | fedlease | INFO |   client_1 [phrasebank]: train=317, val=46, dist={0: 51, 1: 189, 2: 77}
+2026-05-17 07:54:19 | fedlease | INFO |   client_2 [phrasebank]: train=317, val=45, dist={0: 41, 1: 190, 2: 86}
+2026-05-17 07:54:19 | fedlease | INFO |   client_3 [phrasebank]: train=317, val=45, dist={0: 43, 1: 191, 2: 83}
+2026-05-17 07:54:19 | fedlease | INFO |   client_4 [phrasebank]: train=316, val=45, dist={0: 49, 1: 205, 2: 62}
+2026-05-17 07:54:19 | fedlease | INFO |   client_5 [twitter]: train=1671, val=239, dist={0: 251, 1: 1108, 2: 312}
+2026-05-17 07:54:19 | fedlease | INFO |   client_6 [twitter]: train=1670, val=239, dist={0: 271, 1: 1037, 2: 362}
+2026-05-17 07:54:19 | fedlease | INFO |   client_7 [twitter]: train=1670, val=239, dist={0: 251, 1: 1091, 2: 328}
+2026-05-17 07:54:19 | fedlease | INFO |   client_8 [twitter]: train=1670, val=238, dist={0: 233, 1: 1099, 2: 338}
+2026-05-17 07:54:19 | fedlease | INFO |   client_9 [twitter]: train=1670, val=238, dist={0: 246, 1: 1086, 2: 338}
+2026-05-17 07:54:19 | fedlease | INFO | Dataset plots saved to C:\Users\hp\Desktop\Fedlease\outputs\seed_7_full\plots
+2026-05-17 07:54:20 | fedlease | INFO | === Starting FedLEASE Training ===

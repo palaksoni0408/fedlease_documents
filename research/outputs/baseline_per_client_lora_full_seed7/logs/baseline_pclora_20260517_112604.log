@@ -1,0 +1,15 @@
+2026-05-17 11:26:04 | baseline_pclora | INFO | PER-CLIENT-LoRA baseline | seed=7 | device=cuda
+2026-05-17 11:26:10 | baseline_pclora | INFO | Each client trains for 55 local epochs (no sharing)
+2026-05-17 11:43:24 | baseline_pclora | INFO | [phrasebank_test] in-domain acc=0.8658  F1=0.7773
+2026-05-17 11:43:24 | baseline_pclora | INFO | [twitter_test] in-domain acc=0.8163  F1=0.7546
+2026-05-17 11:43:24 | baseline_pclora | INFO | HEADLINE: acc=0.8411  F1=0.7659
+2026-05-17 11:43:24 | baseline_pclora | INFO | PER-CLIENT-LoRA baseline | seed=42 | device=cuda
+2026-05-17 11:43:29 | baseline_pclora | INFO | Each client trains for 55 local epochs (no sharing)
+2026-05-17 12:00:43 | baseline_pclora | INFO | [phrasebank_test] in-domain acc=0.8989  F1=0.8399
+2026-05-17 12:00:43 | baseline_pclora | INFO | [twitter_test] in-domain acc=0.8112  F1=0.7481
+2026-05-17 12:00:43 | baseline_pclora | INFO | HEADLINE: acc=0.8551  F1=0.7940
+2026-05-17 12:00:43 | baseline_pclora | INFO | PER-CLIENT-LoRA baseline | seed=123 | device=cuda
+2026-05-17 12:00:46 | baseline_pclora | INFO | Each client trains for 55 local epochs (no sharing)
+2026-05-17 12:18:00 | baseline_pclora | INFO | [phrasebank_test] in-domain acc=0.8539  F1=0.7670
+2026-05-17 12:18:00 | baseline_pclora | INFO | [twitter_test] in-domain acc=0.8049  F1=0.7381
+2026-05-17 12:18:00 | baseline_pclora | INFO | HEADLINE: acc=0.8294  F1=0.7525
